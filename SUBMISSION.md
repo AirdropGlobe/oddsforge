@@ -47,14 +47,11 @@ own wallets on devnet — no mainnet, no real funds — and every figure is
 reproducible from the on-chain market accounts and the run logs in the repo.
 
 **Links**
-- GitHub: [repo URL — pending: repo is committed locally; push to
-  github.com/AirdropGlobe requires `gh auth login` or a browser push]
-- Live demo: https://muse.ai/files/1462197323632110/1160879976812575/ssr8q18zbaznx8mkmzbtdq1s/index.html
-  (temporary file-host link, expires 2026-12-04 22:42 UTC — replace with the
-  GitHub Pages URL once the repo is pushed; the app is a single-file build,
-  app/dist/index.html, deployable to any static host)
-- Demo video: https://muse.ai/files/1462197323632110/1700746825086436/9g9ufz8leqtcf0mp3z306f6a/oddsforge-demo-walkthrough.mp4
-  (temporary file-host link, expires 2026-12-04 22:51 UTC — re-upload or move
-  to the repo/YouTube before submitting; file also in the workspace evidence)
+- GitHub: https://github.com/AirdropGlobe/oddsforge
+- Live demo: https://airdropglobe.github.io/oddsforge/
+  (GitHub Pages, gh-pages branch — the app is a single-file build,
+  app/dist/index.html)
+- Demo video: https://github.com/AirdropGlobe/oddsforge/blob/master/demo/oddsforge-demo-walkthrough.mp4
+  (48-second walkthrough, silent; narration script in DEMO.md)
 
 **Track/bounty:** Main track + PREDICT Spark (best use of the pm-AMM).
