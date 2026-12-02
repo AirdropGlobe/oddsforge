@@ -1,1 +1,84 @@
-{"builder":"6QApnrMhBHosyoJrcRCv9qjjJkPj99bVUg3V3ww5VyRd","groups":[],"markets":[]}
+{
+  "builder": "6QApnrMhBHosyoJrcRCv9qjjJkPj99bVUg3V3ww5VyRd",
+  "markets": [
+    {
+      "kind": "binary",
+      "id": 167891132198829,
+      "pda": "CYJVMqr6dnbLXN6xHG7q3KyHMa2W3rTdwg5EgEyQEbTu",
+      "name": "Will SOL close above $250 on Dec 31, 2026?",
+      "createSig": "5WGB6oK64VGtVSzvsCd5MTSHjydgN5yEXZK7gr52ptEKQFQi5x7nXssLn4St4NHmgMYk8NASfH5dsiZ3DBAy3FhB"
+    },
+    {
+      "kind": "binary",
+      "id": 121388391653431,
+      "pda": "53A22gLYmiUd3TAXMVV4tv5N9jP6wfqC6c5EScUJFnRu",
+      "name": "Will BTC top $200k before Jan 1, 2027?",
+      "createSig": "3LorwFDY5cDddShQdLpNcaUzJ3ykupz5XiaEPq2jT4eF4ootiZuYMDCdzmCXYWZj1pJtgy2VMDGVyhg3qdg6rDmF"
+    },
+    {
+      "kind": "binary",
+      "id": 108193605942863,
+      "pda": "Eff1AdTKoRSjgy9DvaWfTk4zVa44vB2N2yGpoP311xP8",
+      "name": "Will the pm-AMM Spark bounty have 10+ entries?",
+      "createSig": "33g5uAYSshgNVmTB7P3pDbqRgQdBRX5NMwWe8Z3jjghcTmnBUqweiXyRmwKK1Yn58m28exLEqk4x9WTw3Y667h6g"
+    },
+    {
+      "kind": "binary",
+      "id": 1451995684482,
+      "pda": "7ffzuYNCpwVPJkW6imKnEhxBBzs25ekj7yZENewXoQhf",
+      "name": "Will it rain in Jakarta on Dec 25, 2026?",
+      "createSig": "5vVeqTrxozsszoaBDEBSRdenUj3azGdDpJaztCQpUbLPK4Qa5mKrCiJirGFDC97UyAi4QVRk4dNNPbcXbcDxzJJz"
+    },
+    {
+      "kind": "group-leg",
+      "group": "D5goKi1LP8QxjcWceX4Qa4BS1HHF2hYYtwt42nGqfKVa",
+      "legIndex": 0,
+      "id": 60716591314551,
+      "pda": "8baqNDbDooMgh72DHTj8s3Th5Ru19KFTZT32B8nUJwgP",
+      "name": "Team Perps"
+    },
+    {
+      "kind": "group-leg",
+      "group": "D5goKi1LP8QxjcWceX4Qa4BS1HHF2hYYtwt42nGqfKVa",
+      "legIndex": 1,
+      "id": 54734289896796,
+      "pda": "EYVeFbShVEhQbZxE8aP5fxnaLWnm1feuWVJyF2xHgDxn",
+      "name": "Team Prediction"
+    },
+    {
+      "kind": "group-leg",
+      "group": "D5goKi1LP8QxjcWceX4Qa4BS1HHF2hYYtwt42nGqfKVa",
+      "legIndex": 2,
+      "id": 242532941441103,
+      "pda": "4EirHXiLzvnxG8MczSmF6FA9V5pPRpL6hf34pJybrDK8",
+      "name": "Team Infra"
+    },
+    {
+      "kind": "group-leg",
+      "group": "D5goKi1LP8QxjcWceX4Qa4BS1HHF2hYYtwt42nGqfKVa",
+      "legIndex": 3,
+      "id": 233335310066544,
+      "pda": "HRsvXZ6cqtM2vcPmdu7mdQfYKqLJnNzxByekE7ukUhJq",
+      "name": "Team Consumer"
+    }
+  ],
+  "groups": [
+    {
+      "id": 230222492858438,
+      "pda": "D5goKi1LP8QxjcWceX4Qa4BS1HHF2hYYtwt42nGqfKVa",
+      "name": "Which finalist wins the Solana Perps & PM hackathon?",
+      "legMarketIds": [
+        60716591314551,
+        54734289896796,
+        242532941441103,
+        233335310066544
+      ],
+      "legs": [
+        "8baqNDbDooMgh72DHTj8s3Th5Ru19KFTZT32B8nUJwgP",
+        "EYVeFbShVEhQbZxE8aP5fxnaLWnm1feuWVJyF2xHgDxn",
+        "4EirHXiLzvnxG8MczSmF6FA9V5pPRpL6hf34pJybrDK8",
+        "HRsvXZ6cqtM2vcPmdu7mdQfYKqLJnNzxByekE7ukUhJq"
+      ]
+    }
+  ]
+}

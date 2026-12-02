@@ -15,7 +15,8 @@
  */
 const { PublicKey } = require("@solana/web3.js");
 const { builderKeypair, clientFor, readClient, loadManifest, sleep } = require("./lib.cjs");
-const { marketState, spotMinOut } = require("./quote.cjs");
+const { marketState } = require("./quote.cjs");
+const { marketStateExact, quoteSwapExact, minOutputExact } = require("./exact-quote.cjs");
 
 const args = process.argv.slice(2);
 const ONCE = args.includes("--once");
@@ -46,7 +47,7 @@ async function pass(round) {
     for (const legPda of g.legs) {
       const m = await readClient.fetchMarket(new PublicKey(legPda));
       if (!m) continue;
-      legs.push({ pda: legPda, m, st: marketState(m) });
+      legs.push({ pda: legPda, m, st: marketStateExact(m) });
     }
     if (!legs.length) continue;
     const sum = legs.reduce((a, l) => a + l.st.price, 0);
@@ -71,7 +72,7 @@ async function pass(round) {
       direction = leg.st.price < target[idx] ? "usdcToYes" : "usdcToNo";
     }
     try {
-      const minOut = spotMinOut(leg.st, direction, amountRaw);
+      const minOut = minOutputExact(quoteSwapExact(leg.m, direction, amountRaw), 100);
       const sig = await client.send.swap(new PublicKey(leg.pda), direction, amountRaw, minOut);
       console.log(`  REBALANCE leg ${idx} ${direction} ${SIZE} mUSDC sig ${sig}`);
     } catch (e) {
